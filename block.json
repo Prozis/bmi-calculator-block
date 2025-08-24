@@ -1,0 +1,16 @@
+{
+  "apiVersion": 3,
+  "name": "bl/bmi-calculator",
+  "title": "BMI Calculator Block",
+  "category": "widgets",
+  "icon": "calculator",
+  "description": "Body mass index calculator",
+  "supports": {
+    "html": false
+  },
+  "editorScript": "bmi-calculator-block-editor",
+  "script": "bmi-calculator-block-view",
+  "style": "bmi-calculator-block-style"
+}
+
+
